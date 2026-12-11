@@ -35,4 +35,4 @@ The project is being developed incrementally, with an emphasis on creating a rel
 - **Developer:** Brandin Stanfield
 - **Email:** [Brandin.Stanfield@gmail.com](mailto:Brandin.Stanfield@gmail.com)
 - **GitHub:** [malicehightopp1](https://github.com/malicehightopp1)
-- **Project Repository:** [AdvancedUIMenus](https://github.com/malicehightopp1/AdvancedUIMenus)
+- **Project Repository:** [Project_Ascendant](https://github.com/malicehightopp1/Project_Ascendant)
