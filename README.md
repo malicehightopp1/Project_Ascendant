@@ -2,6 +2,9 @@
 
 ![Unreal Engine](https://img.shields.io/badge/Engine-Unreal%20Engine%205.7-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![GAS](https://img.shields.io/badge/Framework-Gameplay%20Ability%20System-7B2CBF?style=for-the-badge)
+![Genre](https://img.shields.io/badge/Genre-Action%20Combat-8B0000?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange?style=for-the-badge)
 
 Ascendant is a sky-based RPG being developed in **Unreal Engine 5.7 using C++ and their Gameplay ability system framework**. This project has a focus of GAS based stats and abilities that feel dynamic, along with having a development framework that allows easy modularity.
 
