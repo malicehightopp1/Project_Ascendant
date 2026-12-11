@@ -7,7 +7,7 @@ Ascendant is a sky-based RPG being developed in **Unreal Engine 5.7 using C++ an
 
 ---
 
-## 🛠 Project Details
+## Project Details
 
 - **Engine:** Unreal Engine 5.7.4
 - **Language:** C++
@@ -15,14 +15,14 @@ Ascendant is a sky-based RPG being developed in **Unreal Engine 5.7 using C++ an
 
 ---
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Project Status](#-project-status)
 - [Contact](#-contact)
 
 ---
 
-## 🚧 Project Status
+## Project Status
 
 **In Development**
 
@@ -30,7 +30,7 @@ The project is being developed incrementally, with an emphasis on creating a rel
 
 ---
 
-## 📧 Contact
+## Contact
 
 - **Developer:** Brandin Stanfield
 - **Email:** [Brandin.Stanfield@gmail.com](mailto:Brandin.Stanfield@gmail.com)
